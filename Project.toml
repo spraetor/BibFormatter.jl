@@ -8,8 +8,8 @@ BibInternal = "2027ae74-3657-4b95-ae00-e2f7d55c3e64"
 Logging = "56ddb016-857b-54e1-b83d-db4d58db5568"
 
 [compat]
-BibInternal = "0.3.7"
-BibParser = "0.2.3"
+BibInternal = "0.3.7, 0.4"
+BibParser = "0.2.3, 0.3"
 Logging = "1"
 Test = "1"
 julia = "1.6"
